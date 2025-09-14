@@ -25,3 +25,5 @@ token.json
 
 # Development scripts
 setup_and_test.sh
+config.bat
+node_modules
